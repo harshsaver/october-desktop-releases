@@ -1,11 +1,11 @@
-version: 1.0.60
+version: 1.0.63
 files:
-  - url: https://github.com/harshsaver/october-desktop-releases/releases/download/v1.0.60/October-1.0.60-arm64-mac.zip
-    sha512: qvYCm4ESLwZTnjXVsKSO4qJWrMo3GExiOWA9+uk07DdAcoeM7HuBJRUslLYeoJxsR8jEP/9+jKGzL6fTjJaLaQ==
-    size: 304033059
-  - url: https://github.com/harshsaver/october-desktop-releases/releases/download/v1.0.60/October-1.0.60-mac.zip
-    sha512: YNNETIF1KlGcWwHzstxVNnZ3iIthS08/QwymkafqZInIn0W+8AiTU/+ZM6UkCY11zvmyYoPBbtwCWKjS4+y8XQ==
-    size: 310552146
-path: https://github.com/harshsaver/october-desktop-releases/releases/download/v1.0.60/October-1.0.60-arm64-mac.zip
-sha512: qvYCm4ESLwZTnjXVsKSO4qJWrMo3GExiOWA9+uk07DdAcoeM7HuBJRUslLYeoJxsR8jEP/9+jKGzL6fTjJaLaQ==
-releaseDate: '2026-11-21T05:07:51.844Z'
+  - url: https://github.com/harshsaver/october-desktop-releases/releases/download/v1.0.63/October-1.0.63-arm64-mac.zip
+    sha512: +bskTXA4SUGh+zkr5pGM594CtHCunvwJOUcLbUgVsrUF8DY8bYa7QggwpYlpMwCwTGKSURH6avUvnN4NGb7R3A==
+    size: 304208259
+  - url: https://github.com/harshsaver/october-desktop-releases/releases/download/v1.0.63/October-1.0.63-mac.zip
+    sha512: WIx3z3BTp86qnmzlz+WFkltdyHhuYQ709c7mbt9+wXYoFOsIIfF4fsEJgdkLe5/M1/EhAxefHMkggzKUAC1kCg==
+    size: 310731485
+path: https://github.com/harshsaver/october-desktop-releases/releases/download/v1.0.63/October-1.0.63-arm64-mac.zip
+sha512: +bskTXA4SUGh+zkr5pGM594CtHCunvwJOUcLbUgVsrUF8DY8bYa7QggwpYlpMwCwTGKSURH6avUvnN4NGb7R3A==
+releaseDate: '2026-12-22T23:55:18.290Z'
